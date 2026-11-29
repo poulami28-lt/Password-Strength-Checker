@@ -1,0 +1,12 @@
+import datetime
+
+now = datetime.datetime.now()
+
+print("Current Date and Time:")
+print(now)
+
+date = now.strftime("%d-%m-%Y")
+time = now.strftime("%H:%M:%S")
+
+print("Date:", date)
+print("Time:", time)
